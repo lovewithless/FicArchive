@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "FicArchive",
+  "short_name": "FicArchive",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e6f0e2",
+  "theme_color": "#e6f0e2",
+  "icons": [
+    { "src": "./ficarchive-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./ficarchive-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./ficarchive-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

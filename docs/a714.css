@@ -1,0 +1,28 @@
+/* Initial paint before the book database opens. Never use a remote image for startup. */
+#fic-startup{position:fixed;inset:0;z-index:2147483647;background:#F6F2E9;color:#657B70;background-repeat:no-repeat;background-position:center;background-size:cover;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow:auto;padding:24px;box-sizing:border-box}
+@media(prefers-color-scheme:dark){#fic-startup{background-color:#202823;color:#B9C8B9}}
+#fic-startup[hidden],#fic-startup .fic-boot-content[hidden],.fic-boot-content [hidden],.fic-boot-error[hidden]{display:none!important}
+html[data-fic-boot] .shell{visibility:hidden}html[data-fic-boot]{overflow:hidden}
+.fic-boot-content{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px;box-sizing:border-box}
+.fic-boot-logo{width:100px;height:100px;object-fit:contain;max-width:50%;flex:none}
+.fic-boot-name{font-size:clamp(22px,5vw,34px);letter-spacing:.04em;font-weight:500}
+.fic-boot-slogan{font-size:13px;margin:0;text-align:center;overflow-wrap:anywhere;max-width:90%}
+.fic-boot-loading{display:flex;flex-direction:column;align-items:center;gap:10px;width:70%;max-width:220px;margin-top:12px}
+.fic-boot-track{height:3px;background:currentColor;opacity:.65;width:70%;border-radius:4px;animation:fic-boot-pulse 1.3s ease-in-out infinite alternate}
+@keyframes fic-boot-pulse{from{opacity:.2;transform:scaleX(.45)}to{opacity:.75;transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.fic-boot-track{animation:none}}
+.fic-boot-error{max-width:420px;padding:16px;border:1px solid currentColor;border-radius:12px;background:var(--paper,#fffdf8);color:var(--ink,#333);overflow-wrap:anywhere}.fic-boot-error button{margin-top:8px}
+.fic-boot-preview{border-radius:9px;min-height:270px;height:340px;overflow:hidden;background-repeat:no-repeat;margin:10px 0}.fic-boot-preview .fic-boot-logo{max-height:110px}.fic-boot-preview .fic-boot-name{font-size:24px}.a714-splash-panel label{display:block;margin:6px 0}.a714-splash-panel label.a692-checkline{display:flex;justify-content:space-between}.a714-splash-panel label input:not([type=checkbox]):not([type=color]),.a714-splash-panel select{max-width:100%;min-width:0}.a714-splash-panel .row{flex-wrap:wrap}.a714-splash-panel .a69-hex{display:flex;align-items:center;gap:6px}
+/* Skin transitions are decoration-only; honor reduced motion. */
+@media(prefers-reduced-motion:reduce){.a68-skin-target::before,.a68-skin-target::after,.a68-skin-target .a68-badge-cell::before,.a68-skin-target .a68-badge-cell::after{transition:none!important;animation:none!important}}
+
+/* Center standalone horizontal badge for visual center / alternating layouts. */
+body .work.a68-skin-target:is([data-a69-layout=center],[data-a69-layout=alternateA],[data-a69-layout=alternateB])>.a67-badge{display:flex;width:max-content;max-width:100%;margin-inline:auto;}
+
+/* Final UI polish: shared startup preview/overlay radius; keep native icon dimensions. */
+.fic-boot-logo{border-radius:22%;aspect-ratio:1;}
+/* Preserve a common three-column track and equal control height in both modes. */
+body #view .a714-splash-panel label.a714-color-row{display:grid;grid-template-columns:minmax(0,40%) var(--a65-control,34px) minmax(0,1fr);gap:6px;align-items:center;}
+.a714-color-caption{min-width:0;overflow-wrap:anywhere;line-height:1.25;}
+body #view .a714-splash-panel label.a714-color-row input{margin:0!important;box-sizing:border-box;align-self:center;min-height:var(--a65-control,34px)!important;height:var(--a65-control,34px)!important;max-height:var(--a65-control,34px);}
+body #view .a714-splash-panel label.a714-color-row input[type=text]{width:100%;min-width:0;}

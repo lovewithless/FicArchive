@@ -1,0 +1,40 @@
+/* Keep old density, theme and card typography; only explicit system size alters UI text. */
+body{--a712-ui-scale:var(--a712-setting-scale,1)}
+.work,.a63-preview-paper,.a68-skin-target{--a712-ui-scale:1}
+.work .workfooter,.work .bulk-check{--a712-ui-scale:var(--a712-setting-scale,1)}
+.a712-font-preview{font-size:calc(15px * var(--a712-ui-scale,1));display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 0;padding:6px;background:var(--bg);border-radius:6px}
+body #view .a712-font-preview button{font-size:calc(12px * var(--a712-ui-scale,1))!important}
+body.a712-large-ui #view :is(input:not([type=checkbox],[type=radio],[type=range],[type=color],[type=hidden],[type=file]),select),body.a712-large-ui .modal :is(input:not([type=checkbox],[type=radio],[type=range],[type=color],[type=hidden],[type=file]),select){height:auto!important;min-height:max(var(--a65-control,30px),2.1em)!important;line-height:1.35}
+body.a712-large-ui :is(button,summary,label){overflow-wrap:anywhere;white-space:normal}
+body #view .bulk-toolbar.a712-bulk{display:flex;flex-direction:column;align-items:stretch;gap:4px;flex:1 1 100%;width:100%;min-width:0}
+.a712-bulk-head,.a712-cp-head{display:flex;align-items:center;justify-content:space-between;gap:5px;min-width:0}
+.a712-bulk-head #bulkcount{min-width:0;flex:1;font-size:calc(12px * var(--a712-ui-scale,1))}
+.a712-bulk-head #bulktoggle{flex:0 1 auto}
+.a712-bulk-scope,.a712-bulk-tools,.a712-cp-tools,.a712-backup-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;align-items:stretch}
+.a712-bulk-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+body #view .a712-bulk button,body #view .a712-cp-tools button{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;min-height:30px!important;height:auto!important;padding:3px 5px!important;line-height:1.25}
+body #view .a712-bulk .a61-danger{color:#9b574f!important}body.dark #view .a712-bulk .a61-danger{color:#f3a49a!important}
+body #view .a712-tag-picker{min-width:0;position:relative;border:1px solid var(--line);border-radius:6px;padding:3px;background:var(--paper)}
+body #view .a65-tag-filter textarea[hidden]{display:none!important}
+body #view .a712-tag-picker .a65-choice{display:flex;flex-wrap:wrap;gap:3px;background:none;border:0;margin:0;padding:0;align-items:center}
+body #view .a712-tag-picker .a65-choice[hidden]{display:none!important}
+.a712-tag-chip{display:inline-flex;align-items:center;gap:2px;background:var(--soft);color:var(--ink);border-radius:5px;padding:2px 3px 2px 6px;max-width:100%;overflow-wrap:anywhere;font-size:calc(12px * var(--a712-ui-scale,1));min-width:0}
+.a712-tag-chip span{min-width:0}
+body #view .a712-tag-chip button{flex:none;min-width:24px;min-height:24px!important;padding:1px 3px!important;line-height:1.2}
+body #view .a712-tag-picker .a65-query{border:0!important;background:transparent;width:100%;box-shadow:none}
+.a712-tag-picker .a65-results{margin:2px -1px 0}
+.a712-cp-head input{flex:1;min-width:0;width:0}.a712-cp-head button{flex:none;max-width:43%;white-space:normal}
+body #view .a712-cp-choice{display:flex;align-items:center;gap:6px;cursor:pointer;margin:0;min-height:32px}
+.a712-cp-choice input{flex:none;width:17px;height:17px;min-height:0;margin:0;accent-color:var(--accent)}.a712-cp-choice small{flex:none}
+#a712-cp-preview{max-height:40vh;overflow:auto;overscroll-behavior:contain}
+.a712-backup-actions{margin:7px 0}.a712-backup-actions button{min-width:0;white-space:normal}.a712-backup-actions .primary{grid-column:1/-1}.a712-backup-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
+.a712-backup .a712-help{margin:4px 0;font-size:calc(12px * var(--a712-ui-scale,1))}.a712-merge-options>.panel{box-shadow:none!important;background:transparent!important;padding:6px 0!important}.a712-merge-options{border-top:1px solid var(--line);padding-top:5px}
+.a712-help{margin:4px 0}.a712-help>summary{font-size:calc(12px * var(--a712-ui-scale,1))}
+/* Native file selection has no desktop drop zone. */
+#drop[hidden]{display:none!important}
+
+/* Public compact bulk toolbar: removed private controls must not leave blank columns. */
+body #view .bulk-toolbar.a712-bulk .a712-bulk-scope>button,body #view .bulk-toolbar.a712-bulk .a712-bulk-tools>button{grid-column:auto;grid-row:auto;min-width:0;width:100%;margin:0;}
+body #view .bulk-toolbar.a712-bulk .a712-bulk-head #bulktoggle{grid-column:auto;grid-row:auto;}
+body #view .a712-bulk-scope,body #view .a712-bulk-tools{grid-template-columns:repeat(3,minmax(0,1fr));}
+body #view .a712-bulk-tools:has(>.a713-cp-bulk){grid-template-columns:repeat(2,minmax(0,1fr));}

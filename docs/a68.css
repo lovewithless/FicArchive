@@ -1,0 +1,30 @@
+/* A6.8. Retain data, compact the card, and isolate the appearance surface. */
+body #view .a4-files .a58-dir-manage{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;align-content:start;grid-auto-rows:auto;gap:4px}
+body #view .a4-files .a58-dir-manage details .row{display:grid;grid-template-columns:minmax(0,1fr);grid-auto-rows:auto;align-items:start;align-content:start;gap:3px;margin:3px 0 3px 9px}
+body #view .a4-files .a58-dir-manage .row>button,body #view .a4-files .a58-dir-manage>button{flex:none;min-height:var(--a65-control)!important;height:auto;max-height:none;text-align:left;width:100%;padding:4px 8px!important}
+body #dialog.a68-classification-dialog[open]{inset:0;margin:auto;max-height:min(85dvh,680px);width:min(92vw,540px);height:max-content;max-width:92vw;overflow:auto}
+.a68-fandom{margin-top:2px;display:flex;flex-wrap:wrap;gap:2px 5px;align-items:center}.a68-fandom .facet-tag{margin:0!important;padding:1px 0!important;min-height:0!important;background:transparent;border:0;color:var(--ink);font-size:var(--a62-tag-size,11px)}
+.work.blurb .workhead{gap:6px;align-items:flex-start}.work.blurb .work-tags .tag-group{margin:3px 0}.work.blurb .work-tags .tag-group small{margin:0;line-height:1.3}.work.blurb .summary{white-space:pre-wrap;max-height:none;overflow:visible}
+.a67-tiles.required-tags{position:relative;display:grid;grid-auto-rows:auto;gap:var(--a68-gap,2px);align-items:center;justify-items:center}.a67-square.required-tags{grid-template-columns:repeat(2,max-content)}.a67-horizontal.required-tags{grid-template-columns:repeat(4,max-content)}.a68-badge-cell{display:inline-flex;align-items:center;justify-content:center;min-width:0}.a67-tile.a68-tile{box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:var(--a68-w,24px);height:var(--a68-h,24px);min-width:0;padding:0;border:var(--a68-b,0px) solid var(--a68-bc,transparent);border-radius:var(--a68-r,3px);background:var(--tile-bg);color:var(--tile-ink);font-size:var(--a68-f,10px);line-height:1;text-align:center;white-space:normal;overflow-wrap:anywhere;overflow:hidden}.a68-icon{width:90%;height:90%;object-fit:contain}.a68-decoration{grid-column:1/-1;max-width:100%;max-height:45px;object-fit:contain;pointer-events:none}.a68-beauty-link{width:100%;margin-bottom:8px;text-align:left}.a68-badge-settings{border-block:1px solid var(--line);padding:7px 0;margin:8px 0}.a68-badge-settings[hidden],.a63-theme[hidden]{display:none!important}.a68-badge-settings h3,.a68-badge-settings h4{margin:4px 0}.a68-badge-settings #a68-fields{display:grid;gap:3px}.a68-badge-settings #a68-fields label{display:grid;grid-template-columns:minmax(90px,1fr) minmax(0,1fr);align-items:center;gap:6px}.a68-badge-settings #a68-fields input,.a68-badge-settings #a68-fields select{width:100%;max-width:none;min-width:0}.a68-skins textarea{width:100%;min-height:125px;font-family:monospace}.a68-skins label{display:block;margin:6px 0}.a68-skins input[type=file],.a68-badge-settings input[type=file]{width:100%;max-width:100%;min-width:0;font-size:calc(11px * var(--a712-ui-scale,1))}.a68-skins .row{flex-wrap:wrap;gap:4px}.a68-skins #a68-sample{pointer-events:none;margin:7px 0}.a68-beauty-display .a63-theme{border:1px solid var(--line);padding:8px;border-radius:6px}.a68-beauty-display .a63-theme>summary{font-size:calc(16px * var(--a712-ui-scale,1));font-weight:700}.a68-beauty-display .a67-rules{margin-top:6px}
+@media(max-width:360px){.a67-horizontal.required-tags{max-width:100%}.a68-badge-settings #a68-fields label{grid-template-columns:minmax(80px,1fr) minmax(0,1fr)}.a68-badge-settings input[type=file]{max-width:100%}}
+
+.a68-shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.a68-shortcuts button{min-width:0;white-space:normal;text-align:left}.a67-badge{max-width:100%}.a67-horizontal.required-tags{grid-template-columns:repeat(4,minmax(0,max-content));max-width:100%}.a68-badge-cell,.a68-tile{max-width:100%}
+
+body[data-a68-corner-top] .a68-skin-target::before,body[data-a68-corner-bottom] .a68-skin-target::after{position:absolute;pointer-events:none;z-index:-1;display:block;line-height:1;color:var(--accent);background-repeat:no-repeat;background-size:contain;opacity:.35}
+body[data-a68-corner-top] .a68-skin-target{position:relative;isolation:isolate}body[data-a68-corner-bottom] .a68-skin-target{position:relative;isolation:isolate}
+body[data-a68-corner-top] .a68-skin-target::before{content:'';background-image:var(--a68-corner-top);background-position:left top;width:44px;height:44px;top:2px;left:2px;opacity:.28;transform:none}
+body[data-a68-corner-bottom] .a68-skin-target::after{content:'';background-image:var(--a68-corner-bottom);background-position:right bottom;width:44px;height:44px;bottom:2px;right:2px;opacity:.28;transform:none}
+@media(max-width:360px){.a68-skin-target .a67-horizontal .a68-tile{max-width:100%}}
+
+/* Tag groups can flow into optional skin columns without increasing card width. */
+.work.blurb .work-tags>.tag-group{min-width:0;overflow-wrap:anywhere}
+.work.blurb .work-tags .facet-tag{max-width:100%;overflow-wrap:anywhere}
+/* Text adornments on the four-cell wrapper do not become grid cells. */
+.a67-tiles.required-tags::before,.a67-tiles.required-tags::after{position:absolute;inset-inline-end:0;pointer-events:none}
+.a67-tiles.required-tags::before{inset-block-start:0}
+.a67-tiles.required-tags::after{inset-block-end:0}
+
+/* Independent containing block for custom CSS in both real cards and previews. */
+.work.a68-skin-target{position:relative;isolation:isolate;overflow:hidden;overflow:clip;}
+.work.a68-skin-target>.a69-card-background{pointer-events:none;}
+.a68-skins #a68-css-result ul{max-height:12em;overflow:auto;padding-inline-start:1.5em;overflow-wrap:anywhere}

@@ -1,0 +1,26 @@
+/* Keep translated labels readable at narrow widths and large system text sizes. */
+html[lang="en"] :is(.modal,#view,#nav) :is(button,summary,label),
+html[lang="ja"] :is(.modal,#view,#nav) :is(button,summary,label) {
+  overflow-wrap: anywhere;
+  white-space: normal;
+  min-inline-size: 0;
+}
+html[lang="en"] :is(.a713-major,.a713-module,.a63-backup,#public-locale-panel) {
+  min-inline-size: 0;
+}
+html[lang="en"] .a68-shortcuts button { min-block-size: 3em; }
+html[lang="ja"] button { line-height: 1.45; }
+@media(max-width:400px){
+  html[lang="en"] .a713-beauty-root .a68-shortcuts {grid-template-columns:repeat(2,minmax(0,1fr))}
+  html[lang="en"] #view .a58-scan-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+@media(max-width:420px) {
+  #view .a58-tools .a58-inline-field {
+    grid-template-columns: minmax(0,1fr);
+  }
+  #view .a58-tools select {
+    box-sizing: border-box;
+    max-inline-size: 100%;
+  }
+}

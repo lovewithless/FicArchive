@@ -1,0 +1,81 @@
+/* Independent typography: user CSS never chooses the font family. */
+body,body .shell,body button,body input,body select,body textarea{font-family:var(--a69-font-global,system-ui,sans-serif)!important}
+body .a68-skin-target,body .a68-skin-target .a68-tile{font-family:var(--a69-font-badge,var(--a69-font-global,system-ui,sans-serif))!important}
+body .a68-skin-target{font-family:var(--a69-font-global,system-ui,sans-serif)!important}
+body .a68-skin-target .workhead h3,body .a68-skin-target .workhead h3 button{font-family:var(--a69-font-title,var(--a69-font-global,system-ui,sans-serif))!important}
+body .a68-skin-target .a69-author,body .a68-skin-target .a69-author button,body .a68-skin-target .fandoms,body .a68-skin-target .fandoms button{font-family:var(--a69-font-author,var(--a69-font-global,system-ui,sans-serif))!important}
+body .a68-skin-target .work-tags,body .a68-skin-target .work-tags button{font-family:var(--a69-font-tags,var(--a69-font-global,system-ui,sans-serif))!important}
+body .a68-skin-target .summary{font-family:var(--a69-font-summary,var(--a69-font-global,system-ui,sans-serif))!important}
+/* Opacity applies to the color layer, not the text. Use safe text color when the backdrop changes. */
+body[data-a69-alpha-status] .work .a69-status .chip{background-color:color-mix(in srgb,var(--soft) var(--a69-status,100%),transparent)!important;color:var(--ink)!important}
+body[data-a69-alpha-button] .work .workfooter button:not(.primary):not([aria-pressed=true]){background-color:color-mix(in srgb,var(--soft) var(--a69-button,100%),transparent)!important;color:var(--ink)!important}
+body[data-a69-alpha-selected] .work .workfooter button[aria-pressed=true],body[data-a69-alpha-selected] .work .workfooter button.primary:not(.a62-read){background-color:color-mix(in srgb,var(--a63-button-accent,var(--accent)) var(--a69-selected,100%),transparent)!important;color:var(--a69-selected-ink,var(--ink))!important;outline:1px solid var(--accent);outline-offset:-1px}
+body[data-a69-alpha-read] .work .workfooter .a62-read{background-color:color-mix(in srgb,var(--a63-button-accent,var(--accent)) var(--a69-read,100%),transparent)!important;color:var(--a69-read-ink,var(--a63-button-ink,var(--paper)))!important;outline:1px solid var(--accent);outline-offset:-1px}
+body[data-a69-alpha-note] .work .a67-note{background-color:color-mix(in srgb,var(--soft) var(--a69-note,100%),transparent)!important}
+body[data-a69-alpha-badge] .a68-tile{background-color:color-mix(in srgb,var(--tile-bg) var(--a69-badge,100%),transparent)!important}
+body[data-a69-alpha-highlight] [data-a62-color]{background-color:color-mix(in srgb,var(--a62-custom-h,var(--a62-h)) var(--a69-highlight,100%),transparent)!important}
+body [data-a62-color][data-a69-highlight=outline]{background:transparent!important;border:1px solid var(--a62-custom-h,var(--a62-h))!important;color:var(--a64-tag-ink,var(--ink))!important;box-shadow:none!important}
+.a69-hl-preview{display:inline-block;overflow-wrap:anywhere;max-width:100%;padding:3px 5px;margin:4px 0}
+.a69-panel{min-width:0;overflow-wrap:anywhere}.a69-panel label{display:grid;gap:4px;margin:6px 0}.a69-panel select,.a69-panel input:not([type=checkbox]){max-width:100%;min-width:0;width:100%}.a69-panel .row{flex-wrap:wrap;gap:5px}.a69-panel button{margin:2px 0;max-width:100%;white-space:normal}.a69-asset img{width:36px;height:42px;object-fit:contain}.a69-opacity-demo{display:flex;flex-wrap:wrap;gap:4px;background:var(--paper);padding:8px;border-radius:5px;position:relative;isolation:isolate}.a69-opacity-demo::before{content:'❦';position:absolute;right:5px;bottom:0;color:var(--accent);font-size:calc(64px * var(--a712-ui-scale,1));opacity:.25;z-index:-1;pointer-events:none}.a69-opacity-demo span{border-radius:4px;color:var(--ink);padding:5px;background:color-mix(in srgb,var(--accent) var(--a69-demo,25%),transparent);font-size:calc(12px * var(--a712-ui-scale,1))}
+.a69-opacity-demo [data-opacity-preview=status]{--a69-demo:var(--a69-status,100%)}
+.a69-opacity-demo [data-opacity-preview=button]{--a69-demo:var(--a69-button,100%)}
+.a69-opacity-demo [data-opacity-preview=selected]{--a69-demo:var(--a69-selected,100%)}
+.a69-opacity-demo [data-opacity-preview=read]{--a69-demo:var(--a69-read,100%)}
+.a69-opacity-demo [data-opacity-preview=note]{--a69-demo:var(--a69-note,100%)}
+.a69-opacity-demo [data-opacity-preview=badge]{--a69-demo:var(--a69-badge,100%)}
+.a69-opacity-demo [data-opacity-preview=highlight]{--a69-demo:var(--a69-highlight,100%)}
+
+.a68-badge-settings #a68-fields label.a69-hex{grid-template-columns:minmax(80px,1fr) 34px minmax(0,110px)}
+.a68-badge-settings #a68-fields label.a69-hex input{height:var(--a65-control,34px);min-height:var(--a65-control,34px)}
+
+.a68-skins #a68-sample.a69-inspecting{pointer-events:auto;cursor:crosshair}.a69-inspecting *{cursor:crosshair!important}
+
+/* R07–R12: local image layers, independent background color, compact navigation. */
+body[data-a69-bg-system]{isolation:isolate}
+body[data-a69-bg-system]::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:var(--a69-bg-system-image);background-size:var(--a69-bg-system-size);background-position:var(--a69-bg-system-position);background-repeat:var(--a69-bg-system-repeat);opacity:var(--a69-bg-system-alpha)}
+.a69-card-background{display:none;pointer-events:none}
+body[data-a69-bg-card] .a68-skin-target{position:relative;isolation:isolate}
+body[data-a69-bg-card] .a68-skin-target>.a69-card-background{display:block;position:absolute;inset:0;z-index:-2;border-radius:inherit;background-image:var(--a69-bg-card-image);background-size:var(--a69-bg-card-size);background-position:var(--a69-bg-card-position);background-repeat:var(--a69-bg-card-repeat);opacity:var(--a69-bg-card-alpha)}
+body[data-a69-alpha-card] .a68-skin-target{background-color:color-mix(in srgb,var(--paper) var(--a69-card,100%),transparent)!important}
+.a69-opacity-demo [data-opacity-preview=card]{--a69-demo:var(--a69-card,100%)}
+.a69-background-setting{margin:8px 0;padding:6px 0;border-bottom:1px solid var(--line)}.a69-background-setting h4{margin:2px 0 5px}.a69-bg-preview{height:90px;background-color:var(--bg);position:relative;overflow:hidden;border-radius:6px}.a69-bg-preview>div{position:absolute;inset:0;pointer-events:none}
+body .a69-recent-row{display:flex;align-items:center;gap:4px;flex-wrap:wrap}body .a69-recent-row small{min-width:0;overflow-wrap:anywhere}body .a69-recent-row button[data-clear-view]{flex:0 0 auto;min-height:24px!important;height:auto!important;padding:2px 6px!important;font-size:calc(11px * var(--a712-ui-scale,1))!important;line-height:1.3;white-space:nowrap}
+body .a51-nav-items{grid-template-columns:repeat(3,minmax(0,1fr));padding-left:0;gap:2px!important}body .a51-nav-items button,body .a51-nav-items button[data-facet=reading]{min-width:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;text-align:center;padding:var(--a65-py,3px) 2px!important;gap:2px;font-size:calc(12px * var(--a712-ui-scale,1))!important;overflow-wrap:anywhere;white-space:normal}body .a51-nav-group>summary{text-align:left}
+@media(max-width:319px){body .a51-nav-items{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.a69-section-title{font-size:calc(16px * var(--a712-ui-scale,1));line-height:1.4;margin:12px 0 5px;color:var(--accent)}
+
+/* Five layout presets, independent from palette and artwork. User CSS keeps higher specificity. */
+body .work.a68-skin-target[data-a69-layout]{padding:var(--a69-layout-pad)!important}
+body .work.a68-skin-target[data-a69-layout] .workhead .grow{min-width:0}
+body .work.a68-skin-target[data-a69-layout] .workhead h3,body .work.a68-skin-target[data-a69-layout] .workhead h3 button,body .work.a68-skin-target[data-a69-layout] .workhead .grow>p{text-align:var(--a69-align-title)!important}
+body .work.a68-skin-target[data-a69-layout] .workhead .a69-author{justify-content:var(--a69-justify-author)!important;text-align:var(--a69-align-author)!important;flex-wrap:wrap}
+body .work.a68-skin-target[data-a69-layout] .workhead .fandoms{justify-content:var(--a69-justify-fandom)!important;text-align:var(--a69-align-fandom)!important}
+body .work.a68-skin-target[data-a69-layout] .length-strip{justify-content:var(--a69-justify-length)!important;text-align:var(--a69-align-length)!important}
+body .work.a68-skin-target[data-a69-layout] .relationship,body .work.a68-skin-target[data-a69-layout] .relationship button{text-align:var(--a69-align-cp)!important;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+body .work.a68-skin-target[data-a69-layout] .summary{text-align:var(--a69-align-summary)!important}
+body .work.a68-skin-target[data-a69-layout] .work-tags>.tag-group{margin:var(--a69-layout-gap) 0!important}
+body .work.a68-skin-target[data-a69-layout] .tag-group>small[hidden]{display:none!important}
+body .work.a68-skin-target[data-a69-layout=compact] .tag-group>small:not([hidden]){display:inline-block!important;margin-right:5px;font-size:.9em}
+body .work.a68-skin-target[data-a69-layout=compact] .tag-group>small::before,body .work.a68-skin-target[data-a69-layout=compact] .tag-group>small::after{content:none}
+body .work.a68-skin-target[data-a69-layout=classic]>.a67-badge,body .work.a68-skin-target[data-a69-layout=compact]>.a67-badge{justify-content:flex-start;margin-left:0;margin-right:auto}
+body .work.a68-skin-target:is([data-a69-layout=center],[data-a69-layout=alternateA],[data-a69-layout=alternateB])>.a67-badge{justify-content:center;margin-left:auto;margin-right:auto}
+body .work.a68-skin-target[data-a69-layout] [data-a64-group=warnings]{text-align:var(--a69-align-warnings)!important}
+body .work.a68-skin-target[data-a69-layout] [data-a64-group=relationships]{text-align:var(--a69-align-relationships)!important}
+body .work.a68-skin-target[data-a69-layout] [data-a64-group=characters]{text-align:var(--a69-align-characters)!important}
+body .work.a68-skin-target[data-a69-layout] [data-a64-group=tags]{text-align:var(--a69-align-tags)!important}
+body .work.a68-skin-target[data-a69-layout] [data-a64-group=customTags]{text-align:var(--a69-align-customTags)!important}
+body .work.a68-skin-target[data-a69-layout] .tag-group>small{ text-align:inherit!important }
+.a69-layout-preview{margin:6px 0;min-width:0}.a69-layout-preview .work{margin:0}.a69-layout-group-edit{padding:4px 0;border-top:1px solid var(--line)}.a69-layout-group-edit label:has(input[type=checkbox]){display:flex;align-items:center;gap:5px}
+
+/* A7.1: inventory counts use the same muted style as reading counts. */
+.a71-inventory-count{font-size:calc(11px * var(--a712-ui-scale,1));color:var(--muted);font-weight:400;font-variant-numeric:tabular-nums}
+
+/* Original work date display: default classic left, center & alternating centered. */
+body .work.a68-skin-target .work-dates{display:flex;flex-wrap:wrap;gap:2px 12px;justify-content:flex-start;text-align:left;font-size:calc(11px * var(--a712-ui-scale,1));color:inherit;line-height:1.5;margin:2px 0 4px;overflow-wrap:anywhere}
+body[data-a68-preset] .work.a68-skin-target:not([data-a69-layout]) .work-dates,body .work.a68-skin-target[data-a69-layout="center"] .work-dates,body .work.a68-skin-target[data-a69-layout="alternateA"] .work-dates,body .work.a68-skin-target[data-a69-layout="alternateB"] .work-dates{justify-content:center;text-align:center}
+
+.work-date-display-settings h3{margin:0 0 6px}
+.work-date-display-settings label{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;min-height:32px}
+.work-date-display-settings label>input{flex:none;margin:0}
+.work-dates>span{min-width:0;max-width:100%}

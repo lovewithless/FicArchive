@@ -1,0 +1,34 @@
+/* Global density. Keep touch targets at least 40 CSS px; do not shrink reading text. */
+body{--a64-pad:9px;--a64-gap:5px;--a64-button:40px;--a64-button-y:5px}
+body[data-a64-density=standard]{--a64-pad:13px;--a64-gap:8px;--a64-button:44px;--a64-button-y:8px}
+body[data-a64-density=loose]{--a64-pad:17px;--a64-gap:11px;--a64-button:48px;--a64-button-y:10px}
+body .panel,body .work{padding:var(--a64-pad);margin-bottom:var(--a64-gap)}
+body #view .panel,body[data-a63-page=settings] #view .panel,body[data-a63-page=health] #view .panel{padding:var(--a64-pad);margin-bottom:var(--a64-gap)}
+body #view .row,body #dialog .row{gap:var(--a64-gap);margin-top:var(--a64-gap);margin-bottom:var(--a64-gap)}
+body #view .panel button:not(.quiet,.tag,.a63-swatches button),body .modal button:not(.quiet,.tag,.a63-swatches button),body #view :is(.workfooter,.pager) button,body .brandbar button:not(.brand),body .nav button{min-height:var(--a64-button);padding:var(--a64-button-y) 8px;border-radius:6px;font-size:calc(13px * var(--a712-ui-scale,1));line-height:1.3;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+body #view .panel button.primary,body .modal button.primary{min-height:max(44px,var(--a64-button))}
+body :is(#view .panel,.modal) :is(input:not([type=checkbox],[type=radio],[type=range],[type=color]),select){min-height:var(--a64-button);padding:5px 7px;font-size:calc(13px * var(--a712-ui-scale,1));max-width:100%;min-width:0;box-sizing:border-box}
+body .a51-nav-items{gap:var(--a64-gap)}body .a51-nav-group{margin:2px 0}body .a51-nav-group summary{padding:5px 0}
+.brandbar .brand{min-width:0;overflow-wrap:anywhere;white-space:normal;line-height:1.2;text-align:left}
+.work [hidden],.a64-fold[hidden],.a64-fold-hidden{display:none!important}
+.work .full-summary{display:block!important;max-height:none!important;height:auto!important;overflow:visible!important;-webkit-line-clamp:unset!important;white-space:pre-wrap;overflow-wrap:anywhere}.work .a64-measure-group{display:block}.a64-measure-group>.facet-tag{vertical-align:top;max-width:100%;overflow-wrap:anywhere}
+.work .tag:not([data-a62-color]),#a62-preview .tag:not([data-a62-color]){color:var(--a63-tag-ink,var(--ink))}
+.work .summary,#a62-preview .summary{color:var(--a64-summary-ink,var(--ink))!important}
+.work .a64-fold{display:block;min-height:var(--a64-button);font-size:calc(12px * var(--a712-ui-scale,1));padding:3px 6px;margin:0;color:var(--accent)}
+.a64-display-extra>label{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:5px 0}.a64-display-extra>label input,.a64-display-extra>label select{width:48%;min-width:0}
+.a64-auto{display:flex;align-items:center;gap:5px;margin:0 0 5px;color:var(--muted)}
+#a64-tag-visibility{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;border:0;padding:3px 0;margin:7px 0}#a64-tag-visibility label{display:flex;align-items:center;gap:5px;min-height:36px}#a64-tag-visibility legend{font-size:calc(13px * var(--a712-ui-scale,1));font-weight:600}
+.a64-path{overflow-wrap:anywhere;white-space:pre-wrap}.a64-shelf-shortcuts{flex-wrap:wrap}.a64-shelf-shortcuts button{flex:0 1 auto}
+.a64-import-history details>summary{cursor:pointer;overflow-wrap:anywhere;padding:8px 0}
+.a64-schemes{margin:8px 0}.a64-schemes .row{flex-wrap:wrap}
+.a64-display-extra>.a64-fold-option input{width:auto;min-width:18px;min-height:18px}.a64-display-extra>.a64-fold-option{min-height:36px}
+body #view .importgrid{gap:var(--a64-gap);grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+body #view .importgrid button{min-height:var(--a64-button);padding:var(--a64-button-y) 9px;text-align:left}
+body #view .a4-files .row{gap:var(--a64-gap)}body #view .a4-files p{font-size:calc(12px * var(--a712-ui-scale,1));line-height:1.5;margin:4px 0}
+body #view .a4-files .row>button{flex:1 1 140px}
+
+#a64-fold-options[hidden]{display:none!important}#a64-fold-options>label{display:flex;align-items:center;gap:8px;justify-content:space-between;margin:5px 0}#a64-fold-options input[type=number]{width:45%}
+
+body .a51-nav-group>summary,body .modal .a62-head button{min-height:var(--a64-button)}
+body[data-a64-density] .a63-swatches button{min-height:40px!important}
+body #view .a64-shelf-shortcuts button{max-width:100%;overflow-wrap:anywhere}
