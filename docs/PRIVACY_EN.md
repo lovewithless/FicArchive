@@ -1,6 +1,6 @@
 # FicArchive Privacy Policy
 
-Scope: the Android and Web v1.1.4 release candidate (Android Build 46). Text revised December 6, 2026. This policy describes data processing in the public edition. The effective date and official web hosting provider will be confirmed at release.
+Scope: Android and Web v1.1.4 public edition (Android Build 46). Public privacy notice updated December 7, 2026. This policy describes data processing in the public edition; see the latest notice in this repository.
 
 ## Local-first design
 
@@ -15,8 +15,8 @@ Work-list browsing position (including recent filters, shelves, page numbers and
 | Optional online translation | Selected titles, summaries, fandoms, categories, relationships, characters, archive warnings, and additional tags are sent to your configured DeepSeek, OpenAI, Gemini, or OpenAI-compatible endpoint. Your configured API credentials authenticate requests. Automatic translation does not send story text, author account names, or personal notes, and does not create translated editions. Manual test translations send the text you enter; do not enter story text or sensitive information. Charges, processing, and retention are governed by your chosen third party. |
 | HTTPS-hosted images | After you explicitly authorize them, image servers may receive request URLs, IP addresses, browser information, and other network connection information. Disabled by default; avoid untrusted image sources. |
 | Android file permissions and Google Drive | The system file picker accesses files available through your own account. Entering, parsing, or downloading other people's sharing links is not supported. No shared fiction archive downloads or Google Drive API key are required or provided. Folder authorization depends on the system and file provider. Scanning, linking, and reading uncached files may use the network and mobile data. |
-| External readers | When you select Read, Android passes the selected file to a compatible installed reader. The web edition opens or downloads your own files through the browser. Readers process data under their own policies. FicArchive does not provide a built-in reading service. |
-| Web hosting | Visiting the site requires requests for static assets. The actual host may process IP addresses, browser information, and access logs. The official hosting provider and privacy policy link will be confirmed at publication. These access records are not uploads of the library database. |
+| External readers | When you select Read, Android passes the selected file to a compatible installed reader. The Web edition has no Read button on work cards; users open their original fiction files themselves. Readers process data under their own policies. FicArchive does not provide a built-in reading service. |
+| Web hosting | Visiting the site requires requests for static assets. The official site is hosted on GitHub Pages (https://lovewithless.github.io/FicArchive/). GitHub may process browser information and access records and logs visitors' IP addresses for security purposes. See the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). These access records are not uploads of the library database. |
 
 ## API credentials and backups
 
@@ -28,7 +28,7 @@ Use the application's controls to manage records, clear caches, delete records, 
 
 ## Feedback
 
-Contact the maintainer through the project's officially announced feedback channels. Until those channels are available, do not submit private information to other public platforms. Remove private paths, account details, fiction content, credentials, and other personal information before reporting problems. For security issues, see [SECURITY.md](SECURITY.md). FicArchive is not affiliated with AO3, OTW, Google, or the API providers.
+Use [GitHub Issues](https://github.com/lovewithless/FicArchive/issues) for ordinary feedback. Do not submit private information. Remove private paths, account details, fiction content, credentials, and other personal information before reporting problems. For security issues, see [SECURITY.md](SECURITY.md). FicArchive is not affiliated with AO3, OTW, Google, or the API providers.
 
 
 ### Global UI CSS

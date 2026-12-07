@@ -27,6 +27,8 @@ The public interface supports Simplified Chinese, Traditional Chinese, English a
 
 **[Open FicArchive Web](https://lovewithless.github.io/FicArchive/)** · [Report an issue](https://github.com/lovewithless/FicArchive/issues)
 
+[Privacy policy](docs/PRIVACY_EN.md) · [License](LICENSE) · [Third-party notices](docs/THIRD-PARTY-NOTICES_EN.md)
+
 **Release status:** The v1.1.4 Web edition is live. Android, standalone HTML, full public build source and the user guides are being prepared for GitHub Releases.
 
 FicArchive is not a fiction hosting service, an AO3 scraper, a built-in e-book reader or a full-text translation tool. It is not affiliated with AO3 or the Organization for Transformative Works. Optional third-party services may require internet access and incur their own charges.
@@ -50,6 +52,8 @@ FicArchive 是一款免费、无广告、本地优先的个人同人书库管理
 正式发行将提供 Android APK、在线网页版、离线单文件 HTML，以及中英文图文使用手册。Android 支持关联可访问的原文件并唤起兼容阅读器；网页版专注书库管理。如果无法访问在线站点，可以使用下载后的单文件 HTML 在本地管理书库。
 
 **[打开 FicArchive 在线网页版](https://lovewithless.github.io/FicArchive/)** · [问题反馈](https://github.com/lovewithless/FicArchive/issues)
+
+[隐私政策](docs/PRIVACY.md) · [许可证](LICENSE) · [第三方声明](docs/THIRD-PARTY-NOTICES.md)
 
 **发行状态：** v1.1.4 网页版已上线。Android、离线 HTML、完整公开构建源码和使用手册正在准备 GitHub Releases 发行附件。
 
