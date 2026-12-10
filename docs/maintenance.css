@@ -1,0 +1,53 @@
+.maintenance-scope,.maintenance-search-choices{grid-column:1/-1;min-width:0}.maintenance-scope{display:flex;margin:4px 0;gap:6px}.maintenance-scope select{max-width:100%;width:auto}.maintenance-choices:not(:empty){display:grid;max-height:260px;overflow:auto;border:1px solid var(--line);border-radius:8px;background:var(--paper);margin:4px 0;gap:2px;padding:3px}.maintenance-choice{display:grid;text-align:left;white-space:normal;overflow-wrap:anywhere;min-width:0}.maintenance-choice small{display:block;white-space:normal;overflow-wrap:anywhere}.maintenance-author,.maintenance-bulk input{width:100%;min-width:0}.maintenance-bulk{margin:8px 0}.maintenance-links{gap:10px;flex-wrap:wrap;margin:10px 0}.maintenance-bars{display:grid;gap:8px;margin:12px 0}.maintenance-bars label{display:flex;gap:6px;align-items:center}.maintenance-bars input{width:auto}.fic-immersive body{padding:var(--fic-inset-top,0px) var(--fic-inset-right,0px) var(--fic-inset-bottom,0px) var(--fic-inset-left,0px)!important}.fic-immersive .side{top:var(--fic-inset-top,0px)!important}.fic-immersive dialog{max-height:calc(100dvh - var(--fic-inset-top,0px) - var(--fic-inset-bottom,0px) - 24px)!important}
+
+.fic-immersive #notice{bottom:calc(12px + var(--fic-inset-bottom,0px))!important}.maintenance-bars select{width:auto;max-width:100%}
+
+/* A734.1 / Build48: CSS editor must remain independently scrollable in edge-to-edge mode. */
+html.fic-immersive .fa73-studio .fa73-codebox:not(.fa73-fullscreen) {
+  height: clamp(160px, 52dvh, 420px) !important;
+  max-height: none !important;
+  min-height: 0 !important;
+  touch-action: pan-x pan-y !important;
+}
+html.fic-immersive .fa73-codebox:not(.fa73-fullscreen) > textarea,
+html.fic-immersive .fa73-codebox:not(.fa73-fullscreen) > .fa73-gutter {
+  height: 100% !important;
+  min-height: 0 !important;
+  max-height: none !important;
+}
+html.fic-immersive .fa73-codebox > textarea,
+.fa73-editor-dialog .fa73-codebox > textarea {
+  overflow: auto !important;
+  touch-action: pan-x pan-y !important;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+/* The dialog is a top-layer sibling, not a descendant of any glass panel. */
+html body dialog.fa73-editor-dialog[open] {
+  position: fixed !important;
+  inset: var(--fa73-editor-top,0px) var(--fa73-editor-right,0px) var(--fa73-editor-bottom,0px) var(--fa73-editor-left,0px) !important;
+  width: auto !important; height: auto !important;
+  max-width: none !important; max-height: none !important;
+  min-width: 0; min-height: 0; margin: 0 !important; padding: 0 !important;
+  display: flex !important; flex-direction: column; gap: 0;
+  box-sizing: border-box; overflow: hidden !important;
+  border: 0; border-radius: 0; background: var(--paper); color: var(--ink);
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+  transform: none !important; filter: none !important;
+}
+.fa73-editor-dialog::backdrop { background: transparent; }
+html body .fa73-editor-dialog > .fa73-fullscreen-close {
+  position: static !important; flex: 0 0 auto; align-self: flex-end; margin: 5px 8px;
+  min-height: 36px; max-width: 100%;
+}
+html body .fa73-editor-dialog > .fa73-fullscreen {
+  position: relative !important; inset: auto !important;
+  flex: 1 1 0; height: auto !important; min-height: 0 !important;
+  width: 100%; padding: 0 !important; overflow: hidden !important;
+}
+html body .fa73-editor-dialog .fa73-fullscreen > textarea,
+html body .fa73-editor-dialog .fa73-fullscreen > .fa73-gutter {
+  height: 100% !important; min-height: 0 !important; max-height: none !important;
+}
+/* Wallpaper strips are paint only, never a touch surface. */
+#fic-system-background, #fic-system-background::before { pointer-events: none !important; }

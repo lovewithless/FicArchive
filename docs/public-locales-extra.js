@@ -1,5 +1,10 @@
 /* UI phrase catalogues. No user content or API calls. */
 globalThis.PublicLocaleExtra=Object.freeze({
+"已有唯一 AO3 账号证据的署名自动归组。人工关联可撤销；不同已知账号不自动合并，原署名及旧备注保留。输入名称搜索全库作者；不同账号仅在确认后手动归组。":["Names backed by a unique AO3 account are grouped automatically. Search the library to link accounts manually. Linking distinct accounts requires confirmation and can be undone. Original bylines and notes are kept.", "有唯一 AO3 帳號佐證的署名會自動分組。搜尋全書庫作者即可手動關聯。不同帳號須確認後才能合併，並可撤銷。原始署名與備註會保留。", "一意の AO3 アカウントが確認できる名義は自動でまとめます。ライブラリ全体から作者を検索し、別アカウントをまとめるには確認が必要です。元の名義やメモは保持され、統合は取り消せます。"],
+"确认这两组署名属于同一作者？即使账号不同，也仅在本地合并目录。保留原记录，可撤销。":["Do these bylines belong to the same author? This groups the accounts in your local directory. Original records are kept and you can undo the link.", "這兩組署名屬於同一位作者嗎？兩個帳號只會在本機目錄合併。原始記錄會保留，可撤銷。", "これらの名義は同じ作者のものですか？アカウントは端末内の作者一覧でまとめられます。元の記録は保持され、統合は取り消せます。"],
+"导入时间":["Import date","匯入時間","インポート日時"],
+"日期排序方向":["Date order","日期排序方向","日付の順序"],
+"无效作者":["Invalid author","無效作者","無効な作者"],
  "/ 输出": [
   "- Output",
   "/ 輸出",

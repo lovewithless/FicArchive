@@ -1,0 +1,80 @@
+/* Shared compact search and menu layout; colors remain skin controlled. */
+body #view .library-search .search{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px;align-items:stretch}
+body #view .library-search .search .fic-search-composite{display:flex;align-items:stretch;min-width:0;border:1px solid var(--line);border-radius:8px;background:var(--paper);overflow:hidden;gap:0}
+body #view .library-search .search .fic-search-composite #qScope{flex:0 0 auto;max-width:42%;min-width:0;width:auto;border:0;border-radius:0;background:transparent;padding:4px 4px;font-size:calc(12px * var(--a712-ui-scale,1));border-inline-end:1px solid var(--line);text-overflow:ellipsis}
+body #view .library-search .search .fic-search-composite #q{flex:1 1 0;min-width:0;width:100%;border:0;border-radius:0;background:transparent;padding:4px 6px}
+body #view .library-search .search .fic-search-composite:focus-within{outline:1px solid var(--accent);outline-offset:0}
+body[data-fic-menu-mode]:not([data-fic-menu-mode=classic]) #nav-toggle{display:block}
+body[data-fic-menu-mode]:not([data-fic-menu-mode=classic]) .side>#nav{display:none!important}
+.fic-menu-dialog{position:fixed;box-sizing:border-box;margin:0;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--fic-menu-text,var(--ink));width:auto;height:auto;min-width:0;max-width:none;max-height:none;overflow:auto;overscroll-behavior:contain;inset:calc(var(--fic-menu-safe-top,0px) + 8px) calc(var(--fic-menu-safe-right,0px) + 8px) auto auto;width:min(440px,calc(100dvw - var(--fic-menu-safe-left,0px) - var(--fic-menu-safe-right,0px) - 16px));max-height:calc(100dvh - var(--fic-menu-safe-top,0px) - var(--fic-menu-safe-bottom,0px) - 16px)}
+.fic-menu-dialog::backdrop{background:#0005;backdrop-filter:blur(3px)}
+.fic-menu-header{position:sticky;top:-12px;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 2px;background:color-mix(in srgb,var(--fic-menu-header-base,var(--paper)) var(--fic-menu-header-alpha,0%),transparent);color:var(--fic-menu-header-text,var(--ink));border-radius:var(--fic-menu-header-radius,12px);min-height:40px;padding:6px 8px;top:0}
+.fic-menu-close{font-size:22px;min-width:36px;min-height:36px;line-height:1}
+body .fic-menu-dialog #nav{display:grid!important;max-height:none!important;overflow:visible!important;margin:0!important;gap:8px!important;color:var(--fic-menu-text,var(--ink))}
+body .fic-menu-dialog .a51-nav-group{min-width:0;border-bottom:1px solid var(--line);padding:4px!important}
+body .fic-menu-dialog .a51-nav-group>summary{color:var(--fic-menu-text,var(--ink));font-weight:600}
+body .fic-menu-dialog .a51-nav-items button{background:transparent;border:0;box-shadow:none;color:var(--fic-menu-text,var(--ink));min-height:36px!important}
+body .fic-menu-dialog .a51-nav-items button.active{background:var(--fic-menu-selected,var(--soft));color:var(--fic-menu-text,var(--ink));outline:1px solid var(--line)}
+.fic-menu-dialog[data-fic-menu=drawer]{inset:auto var(--fic-menu-safe-right,0px) var(--fic-menu-safe-bottom,0px) var(--fic-menu-safe-left,0px);width:auto;border-radius:22px 22px 0 0;max-height:calc(100dvh - var(--fic-menu-safe-top,0px) - var(--fic-menu-safe-bottom,0px) - 30px)}
+.fic-menu-dialog[data-fic-menu=drawer] .fic-menu-header:before{content:'';position:absolute;top:0;left:calc(50% - 18px);width:36px;height:4px;border-radius:4px;background:var(--muted)}
+.fic-menu-dialog[data-fic-menu=control],.fic-menu-dialog[data-fic-menu=launcher]{inset:calc(var(--fic-menu-safe-top,0px) + 8px) calc(var(--fic-menu-safe-right,0px) + 8px) calc(var(--fic-menu-safe-bottom,0px) + 8px) calc(var(--fic-menu-safe-left,0px) + 8px);width:auto;height:auto;margin:0 auto;max-width:850px}
+body .fic-menu-dialog[data-fic-menu=control] #nav{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+body .fic-menu-dialog[data-fic-menu=control] .a51-nav-group{background:color-mix(in srgb,var(--fic-menu-base) calc(var(--fic-menu-alpha)*100%),transparent);border:1px solid var(--line);border-radius:14px;padding:8px!important}
+body .fic-menu-dialog[data-fic-menu=control] .a51-nav-group:first-child{grid-column:1/-1}
+body .fic-menu-dialog[data-fic-menu=control] .a51-nav-items{grid-template-columns:repeat(2,minmax(0,1fr))}
+body .fic-menu-dialog:is([data-fic-menu=drawer],[data-fic-menu=launcher]) .a51-nav-items{grid-template-columns:repeat(4,minmax(0,1fr))}
+body .fic-menu-dialog:is([data-fic-menu=drawer],[data-fic-menu=launcher],[data-fic-menu=control]) .a51-nav-items button{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:4px;min-height:64px!important;overflow-wrap:anywhere;line-height:1.3;padding:6px 2px!important}
+.fic-menu-icon{display:inline-flex;align-items:center;justify-content:center;flex:none;width:calc(var(--fic-menu-size,24px) + 16px);height:calc(var(--fic-menu-size,24px) + 16px);background:color-mix(in srgb,var(--fic-menu-base,#fff) calc(var(--fic-menu-alpha,.45)*100%),transparent);color:var(--fic-menu-ink,var(--accent));border:1px solid color-mix(in srgb,currentColor 16%,transparent);border-radius:var(--fic-menu-radius,12px)}
+.fic-menu-icon svg{width:var(--fic-menu-size,24px);height:var(--fic-menu-size,24px);stroke-width:var(--fic-menu-stroke,1.7);pointer-events:none}
+.fic-menu-field{display:grid;gap:4px;min-width:0}.fic-menu-settings,.fic-edge-settings{display:grid;gap:10px}.fic-menu-color-row{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;align-items:center;min-width:0}
+body #view .fic-menu-color-row input{width:100%!important;height:36px!important;min-height:36px!important;max-height:36px!important;box-sizing:border-box!important;margin:0!important;align-self:center!important;border-radius:7px!important}
+body #view .fic-menu-color-row input[type=color]{padding:3px!important}.fic-menu-color-row input[type=color]::-webkit-color-swatch-wrapper{padding:0}.fic-menu-color-row input[type=color]::-webkit-color-swatch{border:0;border-radius:4px}.fic-menu-color-row input[type=color]::-moz-color-swatch{border:0;border-radius:4px}
+.fic-menu-range{display:grid;grid-template-columns:minmax(0,1fr) 45px;align-items:center;gap:8px}.fic-menu-range input{width:100%;min-width:0}.fic-menu-range output{text-align:right}
+.fic-menu-preview{background:var(--soft);padding:12px;border-radius:12px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;color:var(--fic-menu-text)}.fic-menu-preview-item{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px}.fic-menu-preview[data-fic-menu=control]{grid-template-columns:repeat(2,minmax(0,1fr))}.fic-menu-preview:is([data-fic-menu=classic],[data-fic-menu=floating]) .fic-menu-icon{display:none}.fic-menu-preview-item:first-child{background:var(--fic-menu-selected);border-radius:8px}
+.fic-edge-preview{position:relative;background:var(--accent);padding:4px 10px;overflow:hidden;border-radius:10px;display:grid;gap:6px}.fic-edge-preview>div{background:var(--paper);color:var(--ink);padding:9px;border-radius:8px}.fic-edge-preview:not([data-mode=none]):after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,var(--accent),transparent var(--edge-height),transparent calc(100% - var(--edge-height)),var(--accent));pointer-events:none}.fic-edge-preview[data-mode=glass]:after{backdrop-filter:blur(4px);mask-image:linear-gradient(to bottom,black,transparent var(--edge-height),transparent calc(100% - var(--edge-height)),black)}
+.fic-edge-strip{display:block;position:fixed;inset:0;z-index:1488;pointer-events:none!important;background:inherit;--edge-start:var(--fic-inset-top,0px);--edge-end:var(--fic-inset-bottom,0px)}.fic-edge-strip[hidden]{display:none!important}.fic-edge-strip:before{content:'';position:absolute;inset:0;pointer-events:none;background-image:var(--a69-bg-system-image,none);background-size:var(--a69-bg-system-size,cover);background-position:var(--a69-bg-system-position,center);background-repeat:var(--a69-bg-system-repeat,no-repeat);opacity:var(--a69-bg-system-alpha,0)}
+.fic-edge-top{clip-path:inset(var(--edge-start) var(--fic-inset-right,0px) calc(100% - var(--edge-start) - var(--edge-height)) var(--fic-inset-left,0px));mask-image:linear-gradient(to bottom,black var(--edge-start),transparent calc(var(--edge-start) + var(--edge-height)))}
+.fic-edge-bottom{clip-path:inset(calc(100% - var(--edge-end) - var(--edge-height)) var(--fic-inset-right,0px) var(--edge-end) var(--fic-inset-left,0px));mask-image:linear-gradient(to top,black var(--edge-end),transparent calc(var(--edge-end) + var(--edge-height)))}
+.fic-edge-strip[data-mode=glass]{backdrop-filter:blur(8px);background-color:color-mix(in srgb,var(--paper) 28%,transparent)}.fic-edge-strip[data-mode=glass]:before{opacity:calc(var(--a69-bg-system-alpha,0)*.45)}
+@media(max-width:340px){body .fic-menu-dialog:is([data-fic-menu=drawer],[data-fic-menu=launcher]) .a51-nav-items{grid-template-columns:repeat(3,minmax(0,1fr))}body .fic-menu-dialog[data-fic-menu=control] .a51-nav-items{grid-template-columns:1fr}.fic-menu-dialog{padding:8px}}
+
+/* A native dialog also carries .panel, so existing glass CSS reaches its surface. */
+body .fic-menu-dialog.panel{margin:0;min-width:0}
+body .fic-menu-dialog.panel:is([data-fic-menu=control],[data-fic-menu=launcher]){margin:0 auto}
+.fic-menu-total{font-size:18px;font-weight:600;padding:8px 12px;margin:0 0 8px;border-radius:12px;background:var(--soft);color:var(--fic-menu-text,var(--ink))}
+.fic-menu-find{width:100%;margin:0 0 8px;min-width:0}
+.fic-menu-dialog [hidden],.fic-menu-dialog #nav button[hidden],.fic-menu-dialog #nav details[hidden]{display:none!important}
+.fic-menu-grip{display:block;width:52px;min-height:24px;padding:4px;margin:-4px auto 0;background:transparent;border:0;touch-action:none}
+.fic-menu-grip:before{content:'';display:block;margin:auto;width:36px;height:4px;border-radius:5px;background:var(--muted)}
+.fic-menu-dialog[data-fic-menu=drawer] .fic-menu-header:before{content:none}
+body:has(dialog[open]) .fic-edge-strip{display:none!important}
+/* Root-level dialog is kept inside safe insets; existing custom CSS may change colors but not required geometry. */
+body .fic-menu-dialog[open]{position:fixed!important;box-sizing:border-box!important}
+
+/* Build50: one focus boundary, ordinary skin color tokens remain overridable. */
+body #view .library-search .search .fic-search-composite :is(#q,#qScope){border:0!important;border-radius:0!important;background-color:transparent!important;outline:none!important;box-shadow:none!important}
+body #view .library-search .search .fic-search-composite #qScope{border-right:1px solid var(--line)!important}
+body #view .library-search .search .fic-search-composite:focus-within{outline:2px solid var(--accent);outline-offset:0}
+body[data-a69-bg-system] #view .library-search .search .fic-search-composite{background-color:color-mix(in srgb,var(--paper) 45%,transparent)}
+.fic-menu-header .fic-menu-close{color:inherit}
+.fic-menu-header-preview{position:relative;top:auto;min-height:40px}
+/* Decorative only: the image is sized independently of the content and the IME. */
+body[data-fic-wall-ready][data-a69-bg-system]::before{content:none}
+.fic-wallpaper{position:fixed;left:0;top:0;width:var(--fic-wall-w,100vw);height:var(--fic-wall-h,100lvh);z-index:-1;pointer-events:none!important;overflow:hidden;isolation:isolate}
+.fic-wallpaper[hidden],.fic-wall-fill-settings[hidden]{display:none!important}
+.fic-wallpaper-layer,.fic-wallpaper-fill{position:absolute;inset:0;pointer-events:none!important;background-repeat:no-repeat}
+.fic-wallpaper-fill{background-size:cover;transform:scale(1.1)}
+.fic-wallpaper-preview-fill{z-index:0;transform:scale(1.1);background-size:cover}
+.a69-bg-preview>div.fic-wallpaper-preview-layer{z-index:1}
+.fic-edge-strip:before{content:none}
+.fic-edge-strip .fic-wallpaper{position:absolute;z-index:0}
+.fic-edge-strip[data-mode=glass] .fic-wallpaper{opacity:0.45}
+
+.fic-wallpaper{opacity:var(--fic-wall-alpha,1)}
+.fic-edge-strip[data-mode=glass] .fic-wallpaper{opacity:calc(var(--fic-wall-alpha,1)*.45)}
+.fic-wallpaper-fill[hidden]{display:none!important}
+
+/* System bar cover uses exactly the same wallpaper geometry and fill layers. */
+body[data-fic-wall-ready][data-a69-bg-system] #fic-system-background::before{content:none}
+#fic-system-background .fic-wallpaper{position:absolute;z-index:0}
+#fic-system-background,#fic-system-background *{pointer-events:none!important}
